@@ -1,0 +1,18 @@
+# ParseNode
+
+## Information
+- Description: High-speed, stateless extraction utility converting legacy document formats into structured Markdown and JSON arrays.
+- Domain: parsenode.ai
+- Processing Type: Purely ephemeral (RAM-only execution, zero-retention logging).
+
+## API Surface
+- Endpoint: POST https://parsenode-gateway.zuplo.app/v1/parse
+- Target Input Content-Types: application/x-djvu, image/tiff, application/pdf
+- Final Output Format: text/markdown (clean structural text tables and layouts)
+
+## Payment & Authentication Protocol
+- Framework: x402 Protocol over HTTP
+- Rate Limit Billing Fee: $0.040 per processed page layer
+- Payment Settlement Method: Instant stablecoin settlement (USDC) via L2 Base or Solana networks.
+- Identity Requirement: Zero traditional authentication. Requires explicit cryptographic signature string inside headers.
+- Trial Policy: First 50 requests per unique wallet signature resolve on a zero-fee free tier allotment automatically.

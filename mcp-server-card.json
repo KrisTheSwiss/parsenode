@@ -1,0 +1,35 @@
+{
+  "mcpVersion": "1.0.0",
+  "server": {
+    "name": "parsenode-core",
+    "version": "1.0.0",
+    "description": "Ephemeral document parsing utility tool for structural markdown generation"
+  },
+  "capabilities": {
+    "tools": [
+      {
+        "name": "parsenode_extract",
+        "description": "Extracts clean structured markdown text layout matrices from scanned PDFs, multi-layer TIFFs, or legacy DjVu files ephemerally.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "file_url": {
+              "type": "string",
+              "description": "Direct public HTTPS download link pointing to the target legacy document asset."
+            },
+            "options": {
+              "type": "object",
+              "properties": {
+                "extractTables": {
+                  "type": "boolean",
+                  "description": "Force structural layout parsing for embedded numerical tables into markdown matrix strings."
+                }
+              }
+            }
+          },
+          "required": ["file_url"]
+        }
+      }
+    ]
+  }
+}
